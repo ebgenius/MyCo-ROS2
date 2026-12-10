@@ -1,0 +1,1433 @@
+{
+  "meshes": {
+    "myco_description/meshes/MyCo-10-1.00/myco_base.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.13444021344184875,
+          0.09988586604595184,
+          0.07750000059604645
+        ],
+        "aabb_min": [
+          -0.09996478259563446,
+          -0.09988586604595184,
+          -3.957337929572091e-16
+        ],
+        "area": 0.12577325158565078,
+        "centroid": [
+          0.012618209601648592,
+          1.948979092889328e-05,
+          0.030332699143804088
+        ],
+        "digest": "605b97167cbe71a8913a96291bd38d3e58d53939102ec85fd23c949e449fe112",
+        "triangles": 15684
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.267618984176891,
+        14.999242249406635,
+        18.399647535912376
+      ],
+      "normals": "smoothed",
+      "sha256": "05d4314d888497b88d085abe0a4fc6bf506cf742d07d6067a1482f7fd773c058",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-10-1.00/myco_base.STL",
+      "source_sha256": "d57852670a48a20be30eb170b603979df89947eb1223987a6e41bd9f2028a189"
+    },
+    "myco_description/meshes/MyCo-10-1.00/myco_link1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.08210789412260056,
+          0.10504782199859619,
+          0.08451137691736221
+        ],
+        "aabb_min": [
+          -0.08210790902376175,
+          -0.11159999668598175,
+          -0.1914999932050705
+        ],
+        "area": 0.2455353352163099,
+        "centroid": [
+          -2.0397510890200216e-06,
+          0.003590959108261932,
+          -0.039569946450856944
+        ],
+        "digest": "66fd11ed5567ee77cc90be73bf642817639b6f485f950361dd8684285c3e5632",
+        "triangles": 13276
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.105319181838686,
+        13.049426704834854,
+        19.01567092837315
+      ],
+      "normals": "smoothed",
+      "sha256": "5b4e22d54c6af53a091069ee8fa160d6c7cfbf45cd23722b8ee74cada8239eb2",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-10-1.00/myco_link1.STL",
+      "source_sha256": "af362e64fb9137df42b33aedff4057b9a8a6b0bbb837909cbfe1427e8c37c2a7"
+    },
+    "myco_description/meshes/MyCo-10-1.00/myco_link2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.07599654048681259,
+          0.5399926900863647,
+          0.20221757888793945
+        ],
+        "aabb_min": [
+          -0.07599654048681259,
+          -0.07599363476037979,
+          0.08709999918937683
+        ],
+        "area": 0.25868252629512384,
+        "centroid": [
+          4.7609924848131663e-07,
+          0.21499320244558479,
+          0.14245382780214808
+        ],
+        "digest": "00aff206e3ced5c6e955e3ca8488b8e3420ab9979b216a1678fc1a2fd9f74a64",
+        "triangles": 6316
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.6883999483905425,
+        12.65489759093328,
+        15.766083148116564
+      ],
+      "normals": "smoothed",
+      "sha256": "72fa215cedc6773ed4f3bd2de2e4ae630dfb07bbf521fc2765648f91c51f50a4",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-10-1.00/myco_link2.STL",
+      "source_sha256": "077a91c330a70720a3fe9df2a894cfc86941916063b60af16d1346c4f595f884"
+    },
+    "myco_description/meshes/MyCo-10-1.00/myco_link3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.15600000321865082,
+          0.06456150114536285,
+          0.08143099397420883
+        ],
+        "aabb_min": [
+          -0.06503411382436752,
+          -0.06454978883266449,
+          -0.09600000083446503
+        ],
+        "area": 0.15746446246523682,
+        "centroid": [
+          0.03208475035285708,
+          -2.9372175721350342e-06,
+          0.0009814497617278493
+        ],
+        "digest": "15bf02d173e68a8cb35f7ff4657146e5d2103a02845b6d82b50918d442349f18",
+        "triangles": 14984
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.090851195361853,
+        12.70347181122048,
+        18.80767103531313
+      ],
+      "normals": "smoothed",
+      "sha256": "13f71d3fe16691251e5a65aba7871f1717df0fd3708989ddd79b3c3a8c12a8a0",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-10-1.00/myco_link3.STL",
+      "source_sha256": "34b40f6b3236547a371909001b3b2eb28d1feeb7571c518035d63d10f839d625"
+    },
+    "myco_description/meshes/MyCo-10-1.00/myco_link4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.060000061988830566,
+          0.05999999865889549,
+          0.563998281955719
+        ],
+        "aabb_min": [
+          -0.06000000238418579,
+          -0.13580317795276642,
+          0.1469999998807907
+        ],
+        "area": 0.15650754051760107,
+        "centroid": [
+          3.431814700531226e-06,
+          -0.06253707919660524,
+          0.3143244402716652
+        ],
+        "digest": "daf52736de8928de6215219ad9bdf7e1aa787154ddc8713e38a607a0f9608b20",
+        "triangles": 8066
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.3127740113786,
+        12.557736673876912,
+        20.55320240042394
+      ],
+      "normals": "smoothed",
+      "sha256": "83ac33f4c98b2a5657e259925c66154cf6a1bb6849332d6e9681af4c54e7e6e6",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-10-1.00/myco_link4.STL",
+      "source_sha256": "99f543c2922b972ccb4fa41fafcbd91af4dc5fc24579c02906a7206060877cba"
+    },
+    "myco_description/meshes/MyCo-10-1.00/myco_link5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.046227894723415375,
+          0.047016117721796036,
+          0.06972770392894745
+        ],
+        "aabb_min": [
+          -0.04622821509838104,
+          -0.11999999731779099,
+          -0.07999999821186066
+        ],
+        "area": 0.08934701983063013,
+        "centroid": [
+          4.799108509720273e-06,
+          -0.02435819546315094,
+          0.00035555158757838093
+        ],
+        "digest": "bf38843410b9a883d1fe4400bb71024dcfddc5bcabca25bab2b6f898f8edfc26",
+        "triangles": 13006
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.384532969012134,
+        13.98443616432436,
+        17.110564611750412
+      ],
+      "normals": "smoothed",
+      "sha256": "9e485807f3b539e9da354c96c1703e99a0757203f71ccc90f85d7516110dfc82",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-10-1.00/myco_link5.STL",
+      "source_sha256": "0bfa55ea5b97fb041f4ec0b2d41cf28768d70332f99479a73c8d28143999c129"
+    },
+    "myco_description/meshes/MyCo-10-1.00/myco_link6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04349999874830246,
+          0.044844720512628555,
+          0.19200000166893005
+        ],
+        "aabb_min": [
+          -0.04349999874830246,
+          -0.054350003600120544,
+          0.11050000041723251
+        ],
+        "area": 0.04260735982101808,
+        "centroid": [
+          6.173132690367101e-05,
+          -0.0009409798370347075,
+          0.15147433568025293
+        ],
+        "digest": "0c9a72bab68dee1747eba4241355f6140ae96153abf2c013ed6412c72d906b94",
+        "triangles": 14128
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.8769512634001813,
+        13.398201713054506,
+        23.38833402985254
+      ],
+      "normals": "smoothed",
+      "sha256": "f6a76baf54eb03a24c39ba95ded05dbb7a875acc2a1b6e1a2986940da006e7e8",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-10-1.00/myco_link6.STL",
+      "source_sha256": "6edaa93b8172cd9a1b52aa69dc4ec217128265113c19891f9e2ad610511e416f"
+    },
+    "myco_description/meshes/MyCo-15-1.30/myco_base.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.1501142829656601,
+          0.11895319819450378,
+          0.07100000232458115
+        ],
+        "aabb_min": [
+          -0.11900000274181366,
+          -0.11895319819450378,
+          0.0
+        ],
+        "area": 0.1564455708881554,
+        "centroid": [
+          0.011060847334901173,
+          0.0003147070014190617,
+          0.028999695348246427
+        ],
+        "digest": "e5247b969c2834687b30bc500becdf3f061f852e2adf065cc1d5a2767dcfcffa",
+        "triangles": 12418
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.332177514895367,
+        14.936307882814734,
+        18.770863109568516
+      ],
+      "normals": "smoothed",
+      "sha256": "036fcffe9e86adb5e428786a2f297621f8def897950cb905af4614e52f3f1821",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-15-1.30/myco_base.STL",
+      "source_sha256": "638891f1756215b0b7bcf125a94a90b96b3ed4ce1964cd7af1c0e2a19f86aec9"
+    },
+    "myco_description/meshes/MyCo-15-1.30/myco_link1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.10454287379980087,
+          0.11911933124065399,
+          0.10476270318031311
+        ],
+        "aabb_min": [
+          -0.10452792793512344,
+          -0.12999999523162842,
+          -0.20000000298023224
+        ],
+        "area": 0.3513105730455307,
+        "centroid": [
+          -2.244700174063537e-06,
+          0.005263939876965337,
+          -0.03560318249965358
+        ],
+        "digest": "3dfbb3ec18026b5dc3855541ed82d13ac32008412de6b38a424ed5711875e7be",
+        "triangles": 10174
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.975229727435244,
+        12.364735505220352,
+        19.320493867586833
+      ],
+      "normals": "smoothed",
+      "sha256": "db2179186fc929cfb6b6aa85ead0df412ae128a920f8aeb4b73eee8479f6ee97",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-15-1.30/myco_link1.STL",
+      "source_sha256": "52a885affd7badde26aaac819bc812f138980bed57257164538327e2f4bdacdd"
+    },
+    "myco_description/meshes/MyCo-15-1.30/myco_link2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.09249677509069443,
+          0.7899950742721558,
+          0.21825039386749268
+        ],
+        "aabb_min": [
+          -0.09249654412269592,
+          -0.09249652922153473,
+          0.08700000494718552
+        ],
+        "area": 0.3855010412900358,
+        "centroid": [
+          6.605624228748043e-06,
+          0.3082566583178978,
+          0.15402566626366726
+        ],
+        "digest": "236bb6711b1f787205cd01f34425f20df3ecec3d219201fd97cc2f22ab56a00d",
+        "triangles": 6784
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.316141214944703,
+        14.780334101749654,
+        19.952045293780753
+      ],
+      "normals": "smoothed",
+      "sha256": "f081ab7dec4fea512f20355e13cd7759984678250ca3b96847e9cf38d95b3a70",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-15-1.30/myco_link2.STL",
+      "source_sha256": "063c4b17fe8519fe3ab24facabc9a09393c62cb1eb4b2f7eac92372b589b5820"
+    },
+    "myco_description/meshes/MyCo-15-1.30/myco_link3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.15600000321865082,
+          0.06456150114536285,
+          0.08143099397420883
+        ],
+        "aabb_min": [
+          -0.06503411382436752,
+          -0.06454978883266449,
+          -0.09600000083446503
+        ],
+        "area": 0.15746528857218883,
+        "centroid": [
+          0.03208427837856935,
+          -2.225107330610963e-06,
+          0.000981957401198456
+        ],
+        "digest": "b0c23d9756d6cd8151db4082bd69d8df82d989fe26cc825792e75e6b7a665b00",
+        "triangles": 14950
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.156101800273552,
+        12.746596310926424,
+        18.93989848793414
+      ],
+      "normals": "smoothed",
+      "sha256": "fdb1978c95bab81996744bb395ecd7f760c75580ad167f7e4d47b548558b205f",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-15-1.30/myco_link3.STL",
+      "source_sha256": "afd3d6517178247ff59795ab564273aefa6e0796d46610033043b5ecb3570ab8"
+    },
+    "myco_description/meshes/MyCo-15-1.30/myco_link4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.06000000983476639,
+          0.06000000238418579,
+          0.6139979958534241
+        ],
+        "aabb_min": [
+          -0.06000000983476639,
+          -0.13580289483070374,
+          0.1469999998807907
+        ],
+        "area": 0.17106647098822148,
+        "centroid": [
+          1.7859554535591823e-05,
+          -0.06336376880029446,
+          0.33705242797096213
+        ],
+        "digest": "10ddc9b49c17c6ef2352da9f86e471599af37d76145a8a0188336a0868a08125",
+        "triangles": 7584
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.1308643848129,
+        13.074361325707374,
+        19.304700552095916
+      ],
+      "normals": "smoothed",
+      "sha256": "1a795493be70d13c4bbfe5cace379e7061d342f6595f4143af67f7f75e3a5220",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-15-1.30/myco_link4.STL",
+      "source_sha256": "9de9a89afac86d856daaca9e77c3cdad51d2f9412732c8dbcf2fc304de37e434"
+    },
+    "myco_description/meshes/MyCo-15-1.30/myco_link5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.046227894723415375,
+          0.047016117721796036,
+          0.06972770392894745
+        ],
+        "aabb_min": [
+          -0.04622821509838104,
+          -0.11999999731779099,
+          -0.07999999821186066
+        ],
+        "area": 0.08934658506910842,
+        "centroid": [
+          4.601377713120537e-06,
+          -0.024358424189623158,
+          0.00035584740747228894
+        ],
+        "digest": "3dd9d2d5e0f3b97489fd3a3f3a7d28d66e111191cc141f4e86aa71761da4eb6c",
+        "triangles": 13002
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.361576143987376,
+        13.95751641034949,
+        17.136465571064207
+      ],
+      "normals": "smoothed",
+      "sha256": "b00eba4e1a5bd5c1b646e83b8dbad121c781f14e31211ed0f27358743e978f88",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-15-1.30/myco_link5.STL",
+      "source_sha256": "032f8f21c16cf3133305e5f153b3707ab62298ad47e91dd0cc28a818dc70a19a"
+    },
+    "myco_description/meshes/MyCo-15-1.30/myco_link6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04349999874830246,
+          0.04484453797340393,
+          0.20000000298023224
+        ],
+        "aabb_min": [
+          -0.04349999874830246,
+          -0.054350003600120544,
+          0.11050000041723251
+        ],
+        "area": 0.045943403960238854,
+        "centroid": [
+          8.69842456079675e-05,
+          -0.00100879000097824,
+          0.15637367797532908
+        ],
+        "digest": "edb685c3ffd410e75f6bbdc1b09de1c8578637bebad7bfb6a02c3ec68d54e758",
+        "triangles": 16358
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.4209429992677975,
+        14.117606474021848,
+        23.900226953027275
+      ],
+      "normals": "smoothed",
+      "sha256": "a603b02a2f800c6571c06b27a05d27c232fb59c26cce44b6e9fb00625403b051",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-15-1.30/myco_link6.STL",
+      "source_sha256": "284391eb878d95ff733ccb953e95550e68e86e8f684a17364f32831d4bc4a61e"
+    },
+    "myco_description/meshes/MyCo-3-0.59/myco_base.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.11674021184444427,
+          0.0718475803732872,
+          0.06750000268220901
+        ],
+        "aabb_min": [
+          -0.07196478545665741,
+          -0.0718475803732872,
+          -1.3083641764547682e-20
+        ],
+        "area": 0.07211788480865712,
+        "centroid": [
+          0.015865597296586816,
+          5.604407818262663e-05,
+          0.025786116113885947
+        ],
+        "digest": "34468a6dae81e272490125336b30c9ef77b5849baa690c95cf8650662097540e",
+        "triangles": 13740
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.241721713547649,
+        14.736407646334,
+        16.878390826414016
+      ],
+      "normals": "smoothed",
+      "sha256": "7e7a17dcaee2d1904f77c46244cc9dc1713a47c68e59e5305006b118e9e4715a",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-3-0.59/myco_base.STL",
+      "source_sha256": "1372819e71af123cc020e447d6b7f42499b98887ebad9bc857abcebc08b0aaf7"
+    },
+    "myco_description/meshes/MyCo-3-0.59/myco_link1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.05251641198992729,
+          0.07443998754024506,
+          0.05351654067635536
+        ],
+        "aabb_min": [
+          -0.05252140015363693,
+          -0.08900000154972076,
+          -0.1340000033378601
+        ],
+        "area": 0.11469431958054355,
+        "centroid": [
+          -3.0119467442252494e-06,
+          0.000284221552565384,
+          -0.026740312886570368
+        ],
+        "digest": "e9cf93731594dcbc6913977260e0f0dd6676d848488dfd111644ca0b3b3bbc0e",
+        "triangles": 13598
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.430141607591153,
+        13.585652578450022,
+        17.56352449343029
+      ],
+      "normals": "smoothed",
+      "sha256": "6988646edb8fbf8f6109edab90c2100ea8b422a0a6b859368445b71916127699",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-3-0.59/myco_link1.STL",
+      "source_sha256": "a25fe2302d694a3faf6e21c3d3cb0eef65d4cd413637cf285336545b28c546c8"
+    },
+    "myco_description/meshes/MyCo-3-0.59/myco_link2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04899468645453453,
+          0.3100000023841858,
+          0.14550000429153442
+        ],
+        "aabb_min": [
+          -0.04899468645453453,
+          -0.048994675278663635,
+          0.07100000232458115
+        ],
+        "area": 0.10396644348252204,
+        "centroid": [
+          -1.583630571779356e-05,
+          0.12585241031035851,
+          0.10562328557114108
+        ],
+        "digest": "3efecb98bbcf9dad58b3791ae1a6e42a3acf1b819987167c8bbf5e2d020e20aa",
+        "triangles": 6958
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.394210319682912,
+        14.224028555686871,
+        20.050746822338457
+      ],
+      "normals": "smoothed",
+      "sha256": "c7aef54edf0624d145456134736478dc14b7e432dc81a725204cb72c2818a5f7",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-3-0.59/myco_link2.STL",
+      "source_sha256": "1555d79a4c5645826bdc58693067ce4b8b228dfbe2daebd69cf7c20215030ec3"
+    },
+    "myco_description/meshes/MyCo-3-0.59/myco_link3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.11999999731779099,
+          0.046227894723415375,
+          0.06972770392894745
+        ],
+        "aabb_min": [
+          -0.047016117721796036,
+          -0.04622821509838104,
+          -0.07999999821186066
+        ],
+        "area": 0.08934701983063015,
+        "centroid": [
+          0.024358195463150954,
+          4.799108509718452e-06,
+          0.00035555158757837843
+        ],
+        "digest": "89eb173d79f63763db3e0072f877867a980f46c78f10ed42ff6fdfcb49266265",
+        "triangles": 13006
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.393318796796056,
+        14.009669823545178,
+        17.134540916377933
+      ],
+      "normals": "smoothed",
+      "sha256": "b1e97fdc03a331293b6a1d90f161108be863ef8a0296809bc74cd33645196f82",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-3-0.59/myco_link3.STL",
+      "source_sha256": "88b21a9a3534d97f5607b7e04bd9aeeece353dd5fa241c11322b9c6b222cd2fd"
+    },
+    "myco_description/meshes/MyCo-3-0.59/myco_link4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04501846432685852,
+          0.04499995708465576,
+          0.3639912009239197
+        ],
+        "aabb_min": [
+          -0.04500975087285042,
+          -0.11999999731779099,
+          0.11100000143051147
+        ],
+        "area": 0.08468306423631697,
+        "centroid": [
+          4.1727385733359243e-07,
+          -0.05678894134164274,
+          0.2113920686908089
+        ],
+        "digest": "f1dd82aede808d8f60d71a249f57961e9909fa57af81fbc0149a3a1cd81083fb",
+        "triangles": 8816
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.283325061740297,
+        12.394137889871459,
+        19.905337460131626
+      ],
+      "normals": "smoothed",
+      "sha256": "20bbf2444eb03b281d313ed27fb5084ffbd00fa49d9b9643eacfb44a6f06b462",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-3-0.59/myco_link4.STL",
+      "source_sha256": "c4e6025c4946d4efcf6df00ce432e5804fef193aa31c355981c66c6ddee944d6"
+    },
+    "myco_description/meshes/MyCo-3-0.59/myco_link5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0406738705933094,
+          0.041396141052246094,
+          0.06444599479436874
+        ],
+        "aabb_min": [
+          -0.040689192712306976,
+          -0.1054999977350235,
+          -0.07599999755620956
+        ],
+        "area": 0.07245829569752651,
+        "centroid": [
+          -6.006830557060531e-07,
+          -0.02031788040799954,
+          0.00021099310460550956
+        ],
+        "digest": "9efb68117b9ee4cc81eaf2ae3e16d064324121c0584b8f125ec07b409bfc59c7",
+        "triangles": 9952
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.290553762442718,
+        12.166273497256794,
+        15.595613274942233
+      ],
+      "normals": "smoothed",
+      "sha256": "28a1dde3c02c151c67a3aa5920801557e415e4054edc7fc222357b0307d77f2e",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-3-0.59/myco_link5.STL",
+      "source_sha256": "7f488066ad79ab87391b15beb156beed4bf2532b49ebab2fd95ff04c1a14b5b9"
+    },
+    "myco_description/meshes/MyCo-3-0.59/myco_link6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04349999874830246,
+          0.044844720512628555,
+          0.17499999701976776
+        ],
+        "aabb_min": [
+          -0.04349999874830246,
+          -0.054350003600120544,
+          0.09799999743700027
+        ],
+        "area": 0.039505460944993014,
+        "centroid": [
+          6.656654242996343e-05,
+          -0.0010139122440143802,
+          0.13770805071494857
+        ],
+        "digest": "2b17cadb33d17793c347aeac0250ed1b6d1f17dc3dacb9edc5d5b3d42443dd93",
+        "triangles": 14458
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.106175362030568,
+        13.66424039770822,
+        23.438418349800315
+      ],
+      "normals": "smoothed",
+      "sha256": "a639c0caf5d0b625527a1651a421a9ea2dba9c9aa6d4d7af24fa983ff0e4f300",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-3-0.59/myco_link6.STL",
+      "source_sha256": "7b5db2cb5a91cff5c8c97d030bbce135fce801aaa9ec1ced0c1f288d443433f5"
+    },
+    "myco_description/meshes/MyCo-3.5-0.95/myco_base.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.1169402152299881,
+          0.07799141854047775,
+          0.0729999989271164
+        ],
+        "aabb_min": [
+          -0.07796478271484375,
+          -0.07799141854047775,
+          -2.1033522146218786e-17
+        ],
+        "area": 0.08620642767563674,
+        "centroid": [
+          0.013784148386826421,
+          4.6116798012291945e-05,
+          0.02934100414955371
+        ],
+        "digest": "f27ff95d9aaae2f094f48adc0e072d6df9325a9b32713d3f8539e0f94655baec",
+        "triangles": 14080
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.890789980821853,
+        15.000011655950795,
+        19.373856171140115
+      ],
+      "normals": "smoothed",
+      "sha256": "e6bc0e3900f0c56707a1898495d4eb576549161ba2eb8e8a597b740a752202ec",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-3.5-0.95/myco_base.STL",
+      "source_sha256": "ac7d018d4dbe348fd932555b8c8b11c2c160179743904d854b23a39eaddb8e1b"
+    },
+    "myco_description/meshes/MyCo-3.5-0.95/myco_link1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.06460271775722504,
+          0.0814516469836235,
+          0.06503411382436752
+        ],
+        "aabb_min": [
+          -0.06459648162126541,
+          -0.09600000083446503,
+          -0.15600000321865082
+        ],
+        "area": 0.1575831935644708,
+        "centroid": [
+          2.2981221545655437e-06,
+          0.0009935013076816993,
+          -0.03208572595399683
+        ],
+        "digest": "8c4d72f810cec21ff50892acf164f30e4a8a0156fa6f21999001a80cc22fd858",
+        "triangles": 50880
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.1297151535019747,
+        5.260542206865302,
+        15.598543295931583
+      ],
+      "normals": "smoothed",
+      "sha256": "81d7444cbb860b8f0b75a182d377f1440e213bddd497f2eaf1a995d3cc226847",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-3.5-0.95/myco_link1.STL",
+      "source_sha256": "3e71f2ed4a183a973722acba8c6b2e10578c6e84b09ede34585d0e1964188f7e"
+    },
+    "myco_description/meshes/MyCo-3.5-0.95/myco_link2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.05899624526500702,
+          0.5039937496185303,
+          0.17599999904632568
+        ],
+        "aabb_min": [
+          -0.05899624526500702,
+          -0.05899398773908615,
+          0.07999999821186066
+        ],
+        "area": 0.18464753927786481,
+        "centroid": [
+          -9.895083813882871e-06,
+          0.20401542830406688,
+          0.12471590594963443
+        ],
+        "digest": "c53417c23c6c54702199c739002fa482f18fa0bc73b52afd3081b86426bfaaf5",
+        "triangles": 6106
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.774863024606653,
+        12.975543493778217,
+        19.988425716387493
+      ],
+      "normals": "smoothed",
+      "sha256": "ebf077260dda09fe0ef66ba0ab391990c48f80ebfa8f9669fb2a3f74d1ea5a83",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-3.5-0.95/myco_link2.STL",
+      "source_sha256": "5fb04e768265fc0f6b88e2e46f08059e6a0466e1241955fb187c7a6351c9ecc6"
+    },
+    "myco_description/meshes/MyCo-3.5-0.95/myco_link3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.1340000033378601,
+          0.05252140015363693,
+          0.07443998754024506
+        ],
+        "aabb_min": [
+          -0.05351654067635536,
+          -0.05251641198992729,
+          -0.08900000154972076
+        ],
+        "area": 0.11469431958054355,
+        "centroid": [
+          0.02674031288657036,
+          3.0119467442228786e-06,
+          0.000284221552565384
+        ],
+        "digest": "b9d1ab5f5d6c7251224db6f3aa7060fa6aea4df7ec2d1d0f8d3f198aa3871286",
+        "triangles": 13598
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.430141607591153,
+        13.585652578450022,
+        17.56352449343029
+      ],
+      "normals": "smoothed",
+      "sha256": "0c6acca36ff9bee84507adfc84465b0bd95a7e11e5f2d2ca4deb6bb973c62867",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-3.5-0.95/myco_link3.STL",
+      "source_sha256": "e3dcca8095a0e71166f688d3c70a64468cab31b313135c2c4017643f894e0ecb"
+    },
+    "myco_description/meshes/MyCo-3.5-0.95/myco_link4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.05000000074505806,
+          0.04999999701976776,
+          0.5349981784820557
+        ],
+        "aabb_min": [
+          -0.05000000074505806,
+          -0.12150601297616959,
+          0.125
+        ],
+        "area": 0.12069183193396343,
+        "centroid": [
+          2.400520414229594e-06,
+          -0.061607672231968114,
+          0.29306297539593584
+        ],
+        "digest": "5cba40fd1893212991845f887d9f69cf6ccd3cbc2aeb854217b39b0cb7ba2fb7",
+        "triangles": 8436
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.6057363236041144,
+        12.927783532883579,
+        21.838174408045784
+      ],
+      "normals": "smoothed",
+      "sha256": "ee6ef7308525d9085d1b3dd247e4cc69b7144b2dcd42abb56f66274391c0706b",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-3.5-0.95/myco_link4.STL",
+      "source_sha256": "04bc886d265fa3e24b60a4b357e8247d021af97235f40e09c05b9a1bb31ff4d0"
+    },
+    "myco_description/meshes/MyCo-3.5-0.95/myco_link5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0406738705933094,
+          0.041396141052246094,
+          0.06444599479436874
+        ],
+        "aabb_min": [
+          -0.040689192712306976,
+          -0.1054999977350235,
+          -0.07599999755620956
+        ],
+        "area": 0.0724582956975265,
+        "centroid": [
+          -6.006830557060532e-07,
+          -0.020317880407999544,
+          0.00021099310460550962
+        ],
+        "digest": "ce779d1e9787adf06280ecea16571194315de45a0feffa95f49d1ed91fadb6f3",
+        "triangles": 9952
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.290553762442718,
+        12.166273497256794,
+        15.595613274942233
+      ],
+      "normals": "smoothed",
+      "sha256": "806eda375443c3f2c78c83eb12b8af02b968cab1dd55f8af6f892590f2f40dcc",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-3.5-0.95/myco_link5.STL",
+      "source_sha256": "9f2778238b76a768c1f5f6a9d3e0813329f72748a1bb6cc4975511a4581f11bf"
+    },
+    "myco_description/meshes/MyCo-3.5-0.95/myco_link6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04349999874830246,
+          0.044844720512628555,
+          0.17499999701976776
+        ],
+        "aabb_min": [
+          -0.04349999874830246,
+          -0.054350003600120544,
+          0.09799999743700027
+        ],
+        "area": 0.039505460944993014,
+        "centroid": [
+          6.656654242996394e-05,
+          -0.0010139122440143793,
+          0.13770805071494857
+        ],
+        "digest": "55d0fae4d96be7621521703608bcf778e9d75f8e5e69af220da322434c8d7356",
+        "triangles": 14458
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.106175362030568,
+        13.66424039770822,
+        23.438418349800315
+      ],
+      "normals": "smoothed",
+      "sha256": "047509ee67985f018c3b72e308531819807de7f1a69530d14bb408f6f116968c",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-3.5-0.95/myco_link6.STL",
+      "source_sha256": "9833b2e9f38c36ce001279901d4e7036ce40a095e8c8d32fbbce93eb25d03172"
+    },
+    "myco_description/meshes/MyCo-5-0.80/myco_base.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.1169402152299881,
+          0.07799141854047775,
+          0.0729999989271164
+        ],
+        "aabb_min": [
+          -0.07796478271484375,
+          -0.07799141854047775,
+          -2.1033522146218786e-17
+        ],
+        "area": 0.08620642767563674,
+        "centroid": [
+          0.013784148386826421,
+          4.6116798012291945e-05,
+          0.02934100414955371
+        ],
+        "digest": "f27ff95d9aaae2f094f48adc0e072d6df9325a9b32713d3f8539e0f94655baec",
+        "triangles": 14080
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.890789980821853,
+        15.000011655950795,
+        19.373856171140115
+      ],
+      "normals": "smoothed",
+      "sha256": "e6bc0e3900f0c56707a1898495d4eb576549161ba2eb8e8a597b740a752202ec",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-5-0.80/myco_base.STL",
+      "source_sha256": "ac7d018d4dbe348fd932555b8c8b11c2c160179743904d854b23a39eaddb8e1b"
+    },
+    "myco_description/meshes/MyCo-5-0.80/myco_link1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.06454978883266449,
+          0.08143099397420883,
+          0.06503411382436752
+        ],
+        "aabb_min": [
+          -0.06456150114536285,
+          -0.09600000083446503,
+          -0.15600000321865082
+        ],
+        "area": 0.15746446246429852,
+        "centroid": [
+          2.9372171853255207e-06,
+          0.0009814497612812823,
+          -0.03208475035329388
+        ],
+        "digest": "547eb847e95bcb6af05ed2885384bf84acec1c02d5c0c66ddaa803b5407ff0ee",
+        "triangles": 14984
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.090852026450262,
+        12.703471811220446,
+        18.80767103531313
+      ],
+      "normals": "smoothed",
+      "sha256": "14d8488e3663481a3527213e0d49776c27fbffeede27ddffc6cb3632fa398334",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-5-0.80/myco_link1.STL",
+      "source_sha256": "5e91f0007683d95dbacfbffd927da930db24f79739bece84551e51a122fa3143"
+    },
+    "myco_description/meshes/MyCo-5-0.80/myco_link2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.05899624526500702,
+          0.42899373173713684,
+          0.17749999463558197
+        ],
+        "aabb_min": [
+          -0.05899624526500702,
+          -0.05899398773908615,
+          0.07999999821186066
+        ],
+        "area": 0.16435866965833562,
+        "centroid": [
+          -2.4736455474883336e-06,
+          0.16985249443378792,
+          0.12490196108489089
+        ],
+        "digest": "f0c10591bdd2c11f8f670769fa4f591ac0384dd3a6db0c91a0379df0b2a34698",
+        "triangles": 6394
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.812847796097284,
+        12.933976752014468,
+        19.985332448828512
+      ],
+      "normals": "smoothed",
+      "sha256": "99b98f1c7779a47f1b180cedd534836c135aa42a6d30b4f7122976342c48299b",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-5-0.80/myco_link2.STL",
+      "source_sha256": "52afe1fcfab8bfabdf4bb4d7ea34763f0f34fd060b56541ebee66cc7df40019e"
+    },
+    "myco_description/meshes/MyCo-5-0.80/myco_link3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.1340000033378601,
+          0.05252140015363693,
+          0.07443998754024506
+        ],
+        "aabb_min": [
+          -0.05351654067635536,
+          -0.05251641198992729,
+          -0.08900000154972076
+        ],
+        "area": 0.11469431958054355,
+        "centroid": [
+          0.02674031288657036,
+          3.011946744222406e-06,
+          0.000284221552565384
+        ],
+        "digest": "9e22c5ffe296837ed4d8ee22a49c29af9ccb31350fc6cd6b3f8ccac3acbffa7c",
+        "triangles": 13598
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.430141607591153,
+        13.585652578450022,
+        17.56352449343029
+      ],
+      "normals": "smoothed",
+      "sha256": "f865883acb43796e386e604d6b9bae6ae0da796370c4337f4de4d7f919fd0fef",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-5-0.80/myco_link3.STL",
+      "source_sha256": "79a6ee39be9551c0aa42539b8b6b281412a706a7561797a192a6b5962ce187ed"
+    },
+    "myco_description/meshes/MyCo-5-0.80/myco_link4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.05000004917383194,
+          0.05000000074505806,
+          0.45999813079833984
+        ],
+        "aabb_min": [
+          -0.05000004544854164,
+          -0.12150813639163971,
+          0.125
+        ],
+        "area": 0.10644584796553844,
+        "centroid": [
+          -2.4210427604044922e-05,
+          -0.05714502743190591,
+          0.26043128192600795
+        ],
+        "digest": "870cf5d963d5bbba033db37d37872d0ac9d78923c82758c4dffafcded9219419",
+        "triangles": 8220
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.195678027866146,
+        12.576811492951732,
+        19.11019345355976
+      ],
+      "normals": "smoothed",
+      "sha256": "50efd9e9a7d6c5f385ea69c23fc13e12194deb2b8880153bb7d3011e716f0f38",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-5-0.80/myco_link4.STL",
+      "source_sha256": "2c76b7dc803c4cfbaf48d691f9888bdc69cdbe897724067a3e96fd45917cb2a3"
+    },
+    "myco_description/meshes/MyCo-5-0.80/myco_link5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0406738705933094,
+          0.041396141052246094,
+          0.06444599479436874
+        ],
+        "aabb_min": [
+          -0.040689192712306976,
+          -0.1054999977350235,
+          -0.07599999755620956
+        ],
+        "area": 0.0724582956975265,
+        "centroid": [
+          -6.006830557060532e-07,
+          -0.020317880407999544,
+          0.00021099310460550962
+        ],
+        "digest": "372c3bcf34043689c3ce6ac9cf0996909fef7f8d2f812703c752ea4ca83410e5",
+        "triangles": 9952
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.290553762442718,
+        12.166273497256794,
+        15.595613274942233
+      ],
+      "normals": "smoothed",
+      "sha256": "6dec34260a566fba25ec83d02b77920441dea1a13995b6b473294aa6d8c1d185",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-5-0.80/myco_link5.STL",
+      "source_sha256": "882a387e1a37e87775fb72830ae9478145b3952b74e8ea43dfcc50bd691bdb8a"
+    },
+    "myco_description/meshes/MyCo-5-0.80/myco_link6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04349999874830246,
+          0.044844720512628555,
+          0.17499999701976776
+        ],
+        "aabb_min": [
+          -0.04349999874830246,
+          -0.054350003600120544,
+          0.09799999743700027
+        ],
+        "area": 0.039505460944993014,
+        "centroid": [
+          6.65665424299641e-05,
+          -0.0010139122440143793,
+          0.13770805071494857
+        ],
+        "digest": "1d902d9496821001a671f65414cb77f039d38e2553a19e91368c9ad12e82ff8f",
+        "triangles": 14458
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.106175362030568,
+        13.66424039770822,
+        23.438418349800315
+      ],
+      "normals": "smoothed",
+      "sha256": "a5307da192d2d012487ca35da2a6f1a41a3bcbf79a921eb49a6838d33c2bef01",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-5-0.80/myco_link6.STL",
+      "source_sha256": "7b0da06be23add62d3d5fa474b16e0483908840432fe0b76756545c0add21e12"
+    },
+    "myco_description/meshes/MyCo-8-1.30/myco_base.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.13444021344184875,
+          0.09988586604595184,
+          0.07750000059604645
+        ],
+        "aabb_min": [
+          -0.09996478259563446,
+          -0.09988586604595184,
+          -3.957337929572091e-16
+        ],
+        "area": 0.12577325158565078,
+        "centroid": [
+          0.012618209601648592,
+          1.948979092889328e-05,
+          0.030332699143804088
+        ],
+        "digest": "605b97167cbe71a8913a96291bd38d3e58d53939102ec85fd23c949e449fe112",
+        "triangles": 15684
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.267618984176891,
+        14.999242249406635,
+        18.399647535912376
+      ],
+      "normals": "smoothed",
+      "sha256": "05d4314d888497b88d085abe0a4fc6bf506cf742d07d6067a1482f7fd773c058",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-8-1.30/myco_base.STL",
+      "source_sha256": "d57852670a48a20be30eb170b603979df89947eb1223987a6e41bd9f2028a189"
+    },
+    "myco_description/meshes/MyCo-8-1.30/myco_link1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.08210789412260056,
+          0.10504782199859619,
+          0.08451137691736221
+        ],
+        "aabb_min": [
+          -0.08210790902376175,
+          -0.11159999668598175,
+          -0.1914999932050705
+        ],
+        "area": 0.2455353352163099,
+        "centroid": [
+          -2.0397510890200216e-06,
+          0.003590959108261932,
+          -0.039569946450856944
+        ],
+        "digest": "66fd11ed5567ee77cc90be73bf642817639b6f485f950361dd8684285c3e5632",
+        "triangles": 13276
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.105319181838686,
+        13.049426704834854,
+        19.01567092837315
+      ],
+      "normals": "smoothed",
+      "sha256": "5b4e22d54c6af53a091069ee8fa160d6c7cfbf45cd23722b8ee74cada8239eb2",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-8-1.30/myco_link1.STL",
+      "source_sha256": "af362e64fb9137df42b33aedff4057b9a8a6b0bbb837909cbfe1427e8c37c2a7"
+    },
+    "myco_description/meshes/MyCo-8-1.30/myco_link2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0759967640042305,
+          0.6599950790405273,
+          0.20217245817184448
+        ],
+        "aabb_min": [
+          -0.07599654048681259,
+          -0.07599354535341263,
+          0.08709999918937683
+        ],
+        "area": 0.3006454527588931,
+        "centroid": [
+          1.1837111816702562e-05,
+          0.27147880944144903,
+          0.14228070604047605
+        ],
+        "digest": "bd63a3fea9360c20106699d78bcbd8dfdda7df886525cde8a5a5f2368f91b450",
+        "triangles": 6156
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.714789982364074,
+        12.9390300933936,
+        17.75187424323607
+      ],
+      "normals": "smoothed",
+      "sha256": "01b44607fcd10c1d62a20c3e164c933bfa5b23954a8ace41c3d78d48f0374e25",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-8-1.30/myco_link2.STL",
+      "source_sha256": "964ecfce915e2387079940ff781e91eb7bc9aae037c3b96d692286c559bbc4b4"
+    },
+    "myco_description/meshes/MyCo-8-1.30/myco_link3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.15600000321865082,
+          0.06456150114536285,
+          0.08143099397420883
+        ],
+        "aabb_min": [
+          -0.06503411382436752,
+          -0.06454978883266449,
+          -0.09600000083446503
+        ],
+        "area": 0.15746446246523682,
+        "centroid": [
+          0.03208475035285707,
+          -2.9372175721353785e-06,
+          0.0009814497617278493
+        ],
+        "digest": "d76e028ac4835b6918e617df0fb7859d8b7b841f9dc76da087a2c369b4cf8982",
+        "triangles": 14984
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.090851195361853,
+        12.70347181122048,
+        18.80767103531313
+      ],
+      "normals": "smoothed",
+      "sha256": "35c7b400a8f210b3f9d9e200097e1195270a8259d5cdc622d91b79a02d702b34",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-8-1.30/myco_link3.STL",
+      "source_sha256": "a53f00449b7f326c487cf698ea30f53ea1b076024656c1bc494cc27f8814e51f"
+    },
+    "myco_description/meshes/MyCo-8-1.30/myco_link4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.05999999865889549,
+          0.05999999865889549,
+          0.7439982891082764
+        ],
+        "aabb_min": [
+          -0.06000000238418579,
+          -0.13580431044101715,
+          0.1469999998807907
+        ],
+        "area": 0.19899665872291322,
+        "centroid": [
+          3.452376452365751e-06,
+          -0.06741019499705479,
+          0.39656710010741936
+        ],
+        "digest": "dd1fb2bdc7aac1557388f8bb4c084377d6cf15462d9743fe8e2d0af2ed5ed051",
+        "triangles": 8158
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.9184678758161695,
+        12.673065555918113,
+        21.530060304597765
+      ],
+      "normals": "smoothed",
+      "sha256": "ce2c309c33b6a9692e4e4cbd7a1073ebff02c2f920347e4b39febfdac140d3b0",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-8-1.30/myco_link4.STL",
+      "source_sha256": "d8445d9bac4a7f79265c4be7fceb1422ac22c50eb6f5517aa5fd7ab688e43b02"
+    },
+    "myco_description/meshes/MyCo-8-1.30/myco_link5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.046227894723415375,
+          0.047016117721796036,
+          0.06972770392894745
+        ],
+        "aabb_min": [
+          -0.04622821509838104,
+          -0.11999999731779099,
+          -0.07999999821186066
+        ],
+        "area": 0.08934701983063013,
+        "centroid": [
+          4.799108509723914e-06,
+          -0.02435819546315094,
+          0.0003555515875783785
+        ],
+        "digest": "20e266e31b584f06448b4651ddb63908e8c8be949953db4b0240a351de1a1dbd",
+        "triangles": 13006
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.384532969012134,
+        13.98443616432436,
+        17.110564611750412
+      ],
+      "normals": "smoothed",
+      "sha256": "ac15640f9ea9572538ec26fac7b5aeb702f8ca4dac6bf9e7c9ad6028069e92c2",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-8-1.30/myco_link5.STL",
+      "source_sha256": "38cc35a85b39563085b43e193a7a22a6cbe06498eaa8e7d417352f828f36162a"
+    },
+    "myco_description/meshes/MyCo-8-1.30/myco_link6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04349999874830246,
+          0.044844720512628555,
+          0.19200000166893005
+        ],
+        "aabb_min": [
+          -0.04349999874830246,
+          -0.054350003600120544,
+          0.11050000041723251
+        ],
+        "area": 0.04260735982101807,
+        "centroid": [
+          6.173132690366951e-05,
+          -0.0009409798370347111,
+          0.15147433568025287
+        ],
+        "digest": "b37fb874bc6d28d46ffcfe859ff2b4e9d26430737bcd0209cb47bdad36a2a314",
+        "triangles": 14128
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.8769512634001813,
+        13.398201713054506,
+        23.38833402985254
+      ],
+      "normals": "smoothed",
+      "sha256": "12bef69b1ce22c081763c1323dcda218f5b5d1bcdf482b011147036b0e09f32b",
+      "smooth_angle": 30.0,
+      "source": "myco_description/meshes/MyCo-8-1.30/myco_link6.STL",
+      "source_sha256": "4577a3b6761dab693ba4ed415dd22bee38df90caca58c15b269ff223f7e57a42"
+    }
+  },
+  "schema": 2
+}
