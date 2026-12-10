@@ -57,7 +57,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://myco_description/meshes/MyCo-8-1.30/myco_base.STL" />
+          filename="package://myco_description/meshes/MyCo-8-1.30/myco_base.glb" />
       </geometry>
       <material
         name="">
@@ -97,7 +97,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://myco_description/meshes/MyCo-8-1.30/myco_link1.STL" />
+          filename="package://myco_description/meshes/MyCo-8-1.30/myco_link1.glb" />
       </geometry>
       <material
         name="">
@@ -155,7 +155,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://myco_description/meshes/MyCo-8-1.30/myco_link2.STL" />
+          filename="package://myco_description/meshes/MyCo-8-1.30/myco_link2.glb" />
       </geometry>
       <material
         name="">
@@ -213,7 +213,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://myco_description/meshes/MyCo-8-1.30/myco_link3.STL" />
+          filename="package://myco_description/meshes/MyCo-8-1.30/myco_link3.glb" />
       </geometry>
       <material
         name="">
@@ -271,7 +271,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://myco_description/meshes/MyCo-8-1.30/myco_link4.STL" />
+          filename="package://myco_description/meshes/MyCo-8-1.30/myco_link4.glb" />
       </geometry>
       <material
         name="">
@@ -329,7 +329,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://myco_description/meshes/MyCo-8-1.30/myco_link5.STL" />
+          filename="package://myco_description/meshes/MyCo-8-1.30/myco_link5.glb" />
       </geometry>
       <material
         name="">
@@ -387,7 +387,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://myco_description/meshes/MyCo-8-1.30/myco_link6.STL" />
+          filename="package://myco_description/meshes/MyCo-8-1.30/myco_link6.glb" />
       </geometry>
       <material
         name="">
